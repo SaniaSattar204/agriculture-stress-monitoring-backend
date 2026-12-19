@@ -1,0 +1,4 @@
+date,SM%,AirT,RH%,rainfall_mm,NDVI,NDMI,stress
+2026-12-01,25,28,65,2.5,0.72,0.35,Normal
+2026-12-02,18,32,55,0,0.55,0.20,Moderate
+2026-12-03,10,36,40,0,0.32,0.10,High
